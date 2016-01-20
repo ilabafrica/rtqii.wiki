@@ -54,7 +54,8 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - Export and download collected data
  - Data Month changer auto function
 1. Reports
- Logbook
+ 
+Logbook
  - Positive agreement
  - Overall agreement
  - Positive percentage
@@ -78,6 +79,16 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - General pre-certification levels comparison for a given period of time.
  - Pre-certification levels comparison incrementally overtime.
  - Monthly performance comparison per domain.
+
+1. Summaries
+ - Data collection summaries by county, sub-county, facility, sdp and users.
+ - Completed site check summaries.
+ - Downloads and exports of processed reports and raw data.
+
+1. Visualizations
+ - Complete site check
+ - Submission comparison over time.
+ - Data collection summary/ Pie chart side to side drilldowns  for the three checklists 
 
 # Standards
 
