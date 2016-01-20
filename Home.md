@@ -54,8 +54,7 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - Export and download collected data
  - Data Month changer auto function
 1. Reports
- 
-Logbook
+ 1. Logbook
  - Positive agreement
  - Overall agreement
  - Positive percentage
@@ -65,14 +64,14 @@ Logbook
  - Percentage invalid.
  - Chart drilldowns from general to specific
 
- M & E
+ 1. M & E
  - Summary of levels of implementation for the main areas of interest.
  - Snapshot average score of all sites for each pillar.
  - Stage of implementation.
  - Domain responses breakdown.
  - Domain response chart.
 
- SPI-RT
+ 1. SPI-RT
  - SPI-RT scores comparison per domain and overall score/level.
  - Levels comparison across SDPs for sites assessed.
  - Levels comparison across regions for sites assessed.
