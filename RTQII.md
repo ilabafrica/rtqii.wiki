@@ -1,6 +1,7 @@
 # HIV Rapid Test Quality Improvement Initiative
 # Table of Contents
 1. [Introduction](#introduction)
+
 #Introduction
 Between 2004 and 2012, over 159 million HTC sessions were provided with PEPFAR support using HIV rapid tests (RT). Working towards the elimination of new HIV infections under PEPFAR's Combination HIV Prevention strategy will require increasing access to and uptake of HTC and emphasizing efforts to ensure the accuracy of HIV testing. In support of these efforts, the Laboratory, HTC and PMTCT TWGs collectively proposed an HIV Rapid Testing Quality Improvement Initiative (RTQII), which has been approved by Ambassador Goosby. The RTQII aims to ensure the quality of HIV rapid testing and expand upon current in-country HIV rapid testing quality improvement work.
 
