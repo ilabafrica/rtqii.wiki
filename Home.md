@@ -1,6 +1,18 @@
 # HIV Rapid Test Quality Improvement Initiative
 # Table of Contents
 1. [Introduction](#introduction)
+1. [Feature List (Current)](#feature-list-current)
+1. [Standards](#standards)
+ 1. [General Programming](#general-programming)
+ 1. [Database](#database)
+ 1. [PHP Classes](#php-classes)
+ 1. [The views](#laravel-views)
+ 1. [HTML and CSS](#html-and-css)
+ 1. [Javascript](#javascript)
+ 1. [Github](#github)
+ 1. [Tests](#tests)
+1. [Database Model](#database-model)
+
 
 #Introduction
 Between 2004 and 2012, over 159 million HTC sessions were provided with PEPFAR support using HIV rapid tests (RT). Working towards the elimination of new HIV infections under PEPFAR's Combination HIV Prevention strategy will require increasing access to and uptake of HTC and emphasizing efforts to ensure the accuracy of HIV testing. In support of these efforts, the Laboratory, HTC and PMTCT TWGs collectively proposed an HIV Rapid Testing Quality Improvement Initiative (RTQII), which has been approved by Ambassador Goosby. The RTQII aims to ensure the quality of HIV rapid testing and expand upon current in-country HIV rapid testing quality improvement work.
@@ -17,3 +29,9 @@ All seven selected countries, like all PEPFAR-supported ones, are presently impl
 The RTQII indicators are developed to help monitor the implementation of activities and to demonstrate progress in strengthening country capacity to improve the quality of HIV testing. These indicators will help assess processes, outcomes and impact. They may not satisfy every country need and may not be designed to provide information on all aspect of the HTC program in country-specific settings. However, they can be adapted at the country-level to assess the impact of overall efforts geared toward improving the quality of HIV testing.
 
 These indicators have been developed collectively by PEPFAR interagency technical working groups (Laboratory, HTC and PMTCT).
+
+# Feature List (Current)
+
+# Standards
+
+# Database Model
