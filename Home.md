@@ -55,39 +55,39 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - Data Month changer auto function
 1. Reports
  1. Logbook
- - Positive agreement
- - Overall agreement
- - Positive percentage
- - Overall agreement (<95%, 95-98% and >98%) per programmatic area.
- - Overall agreement (<95%, 95-98% and >98%) by geographic region.
- - KHB vs. Determine filter function
- - Percentage invalid.
- - Chart drilldowns from general to specific
+  - Positive agreement
+  - Overall agreement
+  - Positive percentage
+  - Overall agreement (<95%, 95-98% and >98%) per programmatic area.
+  - Overall agreement (<95%, 95-98% and >98%) by geographic region.
+  - KHB vs. Determine filter function
+  - Percentage invalid.
+  - Chart drilldowns from general to specific
 
  1. M & E
- - Summary of levels of implementation for the main areas of interest.
- - Snapshot average score of all sites for each pillar.
- - Stage of implementation.
- - Domain responses breakdown.
- - Domain response chart.
+  - Summary of levels of implementation for the main areas of interest.
+  - Snapshot average score of all sites for each pillar.
+  - Stage of implementation.
+  - Domain responses breakdown.
+  - Domain response chart.
 
  1. SPI-RT
- - SPI-RT scores comparison per domain and overall score/level.
- - Levels comparison across SDPs for sites assessed.
- - Levels comparison across regions for sites assessed.
- - General pre-certification levels comparison for a given period of time.
- - Pre-certification levels comparison incrementally overtime.
- - Monthly performance comparison per domain.
+  - SPI-RT scores comparison per domain and overall score/level.
+  - Levels comparison across SDPs for sites assessed.
+  - Levels comparison across regions for sites assessed.
+  - General pre-certification levels comparison for a given period of time.
+  - Pre-certification levels comparison incrementally overtime.
+  - Monthly performance comparison per domain.
 
 1. Summaries
- - Data collection summaries by county, sub-county, facility, sdp and users.
- - Completed site check summaries.
- - Downloads and exports of processed reports and raw data.
+  - Data collection summaries by county, sub-county, facility, sdp and users.
+  - Completed site check summaries.
+  - Downloads and exports of processed reports and raw data.
 
 1. Visualizations
- - Complete site check
- - Submission comparison over time.
- - Data collection summary/ Pie chart side to side drilldowns  for the three checklists 
+  - Complete site check
+  - Submission comparison over time.
+  - Data collection summary/ Pie chart side to side drilldowns  for the three checklists 
 
 # Standards
 
