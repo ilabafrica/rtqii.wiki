@@ -31,6 +31,29 @@ The RTQII indicators are developed to help monitor the implementation of activit
 These indicators have been developed collectively by PEPFAR interagency technical working groups (Laboratory, HTC and PMTCT).
 
 # Feature List (Current)
+1. Customized ODK collect app
+1. Checklist forms Designed
+ - Logbook
+ - M & E
+ - SPI	
+ - PT Enrollment tool
+1. Ona Platform
+ - Ona-Tablet Link
+ - API 
+ - Checklist forms
+1. Hivqa system 
+ - Logbook, M & E and SPI backbones.
+ - User Management/ Access Controls: Users login/out in different levels; National, county, sub county etc.
+ - System Configurations e.g. facility config, sites config, test kits config etc. 
+ - Filling checklist questionnaires on board hivqa system
+ - Data edits and system settings
+1. Surveys
+ - View collected data
+ - Edit, delete collected data
+ - Automated data duplication function.
+ - Export and download collected data
+ - Data Month changer auto function
+
 
 # Standards
 
