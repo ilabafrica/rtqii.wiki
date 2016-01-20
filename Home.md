@@ -54,10 +54,9 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - Export and download collected data
  - Data Month changer auto function
 1. Reports
- 
-Logbook
- -Positive agreement
- -Overall agreement
+ Logbook
+ - Positive agreement
+ - Overall agreement
  - Positive percentage
  - Overall agreement (<95%, 95-98% and >98%) per programmatic area.
  - Overall agreement (<95%, 95-98% and >98%) by geographic region.
