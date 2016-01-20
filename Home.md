@@ -53,7 +53,31 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - Automated data duplication function.
  - Export and download collected data
  - Data Month changer auto function
+1. Reports
+ Logbook
+ -Positive agreement
+ -Overall agreement
+ - Positive percentage
+ - Overall agreement (<95%, 95-98% and >98%) per programmatic area.
+ - Overall agreement (<95%, 95-98% and >98%) by geographic region.
+ - KHB vs. Determine filter function
+ - Percentage invalid.
+ - Chart drilldowns from general to specific
 
+ M & E
+ - Summary of levels of implementation for the main areas of interest.
+ - Snapshot average score of all sites for each pillar.
+ - Stage of implementation.
+ - Domain responses breakdown.
+ - Domain response chart.
+
+ SPI-RT
+ - SPI-RT scores comparison per domain and overall score/level.
+ - Levels comparison across SDPs for sites assessed.
+ - Levels comparison across regions for sites assessed.
+ - General pre-certification levels comparison for a given period of time.
+ - Pre-certification levels comparison incrementally overtime.
+ - Monthly performance comparison per domain.
 
 # Standards
 
