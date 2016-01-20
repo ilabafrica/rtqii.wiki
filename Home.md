@@ -54,7 +54,7 @@ These indicators have been developed collectively by PEPFAR interagency technica
  - Export and download collected data
  - Data Month changer auto function
 1. Reports
- 1. Logbook
+ * Logbook
   - Positive agreement
   - Overall agreement
   - Positive percentage
